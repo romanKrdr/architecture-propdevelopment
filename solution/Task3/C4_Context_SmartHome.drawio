@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="24.8.0">
+  <diagram name="C4-Context — Smart Home">
+    <mxGraphModel dx="1470" dy="830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="cboundary" value="PropDevelopment [Software System]" style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=bottom;spacing=10;dashPattern=8 4;" vertex="1" parent="1">
+  <mxGeometry x="300" y="120" width="900" height="620" as="geometry" />
+</mxCell><mxCell id="center" value="Мобильное приложение собственника (iOS/Android)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="560" y="200" width="380" height="90" as="geometry"/></mxCell><mxCell id="c3" value="tenant-core-app
+(услуги ЖКУ, API)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+  <mxGeometry x="360" y="360" width="280" height="90" as="geometry" />
+</mxCell><mxCell id="c4" value="CRM (данные собственников)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+  <mxGeometry x="780" y="360" width="280" height="90" as="geometry" />
+</mxCell><mxCell id="c5" value="Smart‑Home Gateway
+(API‑шлюз/интеграции)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+  <mxGeometry x="560" y="500" width="380" height="90" as="geometry" />
+</mxCell><mxCell id="c6" value="Платформа партнёра Smart‑Home" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+  <mxGeometry x="1260" y="320" width="300" height="90" as="geometry" />
+</mxCell><mxCell id="c7" value="Собственник" style="shape=mxgraph.c4.person2;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;" vertex="1" parent="1">
+  <mxGeometry x="80" y="200" width="180" height="90" as="geometry" />
+</mxCell>
+        <mxCell id="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="center" target="c3">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell><mxCell id="c8-label" value="REST/GraphQL, OIDC" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="c8"><mxGeometry x="0.5" y="-1" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry></mxCell><mxCell id="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="center" target="c4">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell><mxCell id="c9-label" value="REST, OIDC" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="c9"><mxGeometry x="0.5" y="-1" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry></mxCell><mxCell id="c10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="center" target="c5">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell><mxCell id="c10-label" value="REST, WebSocket" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="c10"><mxGeometry x="0.5" y="-1" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry></mxCell><mxCell id="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="c5" target="c6">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell><mxCell id="c11-label" value="mTLS, OAuth2 Client Credentials, JSON/CBOR" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="c11"><mxGeometry x="0.5" y="-1" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry></mxCell><mxCell id="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="c7" target="center">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell><mxCell id="c12-label" value="TLS 1.2+, OIDC" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="c12"><mxGeometry x="0.5" y="-1" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
